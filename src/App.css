@@ -1,0 +1,66 @@
+/* Page background */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* Center container */
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Form card */
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h2 {
+  color: #333;
+}
+
+h3 {
+  color: #555;
+}
+
+/* Input fields */
+input {
+  width: 240px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #2e7d32;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #256628;
+}
+
+/* Link text */
+span {
+  color: #1976d2;
+  cursor: pointer;
+}
+
+span:hover {
+  text-decoration: underline;
+}
